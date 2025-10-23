@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue2"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+
+        android:background="@drawable/rounded_corners">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Team 1 :"
+                android:textStyle="bold"
+                android:textColor="@color/blue2"
+                android:layout_weight="1"
+                android:textSize="14dp"/>
+
+            <EditText
+                android:id="@+id/teamA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:gravity="left"
+                android:layout_weight="1"
+                android:textSize="12dp"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Team 2 :"
+                android:textStyle="bold"
+                android:textColor="@color/blue2"
+                android:layout_weight="1"
+                android:textSize="14dp"/>
+
+            <EditText
+                android:id="@+id/teamB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:gravity="left"
+                android:layout_weight="1"
+                android:textSize="12dp"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Result   :"
+                android:textStyle="bold"
+                android:textColor="@color/blue2"
+                android:layout_weight="1"
+                android:textSize="14dp"/>
+
+            <EditText
+                android:id="@+id/result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:gravity="left"
+                android:layout_weight="1"
+                android:textSize="12dp"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" M.O.M   :"
+                android:textStyle="bold"
+                android:textColor="@color/blue2"
+                android:layout_weight="1"
+                android:textSize="14dp"/>
+
+            <EditText
+                android:id="@+id/manOfMatch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:gravity="left"
+                android:layout_weight="1"
+                android:textSize="12dp"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Best Bowler     :"
+                android:textStyle="bold"
+                android:textColor="@color/blue2"
+                android:layout_weight="1"
+                android:textSize="14dp"/>
+
+            <EditText
+                android:id="@+id/topWicketTaker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:gravity="left"
+                android:layout_weight="1"
+                android:textSize="12dp"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Best Batsman  :"
+                android:textStyle="bold"
+                android:textColor="@color/blue2"
+                android:layout_weight="1"
+                android:textSize="14dp"/>
+
+            <EditText
+                android:id="@+id/topScorer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:gravity="left"
+                android:layout_weight="1"
+                android:textSize="12dp"/>
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+</ScrollView>

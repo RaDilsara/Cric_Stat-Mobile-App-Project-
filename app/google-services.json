@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326102916457",
+    "project_id": "cricstat-5cc35",
+    "storage_bucket": "cricstat-5cc35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326102916457:android:51ba79762e5a8374c471f8",
+        "android_client_info": {
+          "package_name": "com.example.cric_stat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqDTmFQsl8I9xJa6rd26g3xQPp3ddO6cE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

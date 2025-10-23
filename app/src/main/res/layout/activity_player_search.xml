@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue2"
+    tools:context=".PlayerSearchActivity">
+
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:background="@color/blue1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/headerTitle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_margin="30dp"
+            android:gravity="center"
+            android:text="Welcome to CrickStat"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="@color/white" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/matchesbutton1"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginHorizontal="5dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/blue1"
+                android:text="Matches" />
+
+            <Button
+                android:id="@+id/playersbutton1"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginHorizontal="5dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/blue2"
+                android:text="Players" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 🔍 Search Row -->
+    <LinearLayout
+        android:id="@+id/searchRow"
+        android:layout_below="@id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:orientation="horizontal">
+
+        <AutoCompleteTextView
+            android:id="@+id/searchBar"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:background="@drawable/blue_border"
+            android:drawableLeft="@android:drawable/ic_menu_search"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:hint="Search Players..."
+            android:padding="12dp"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/enterButton"
+            android:layout_width="95dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="5dp"
+            android:text="Enter"
+            android:backgroundTint="@color/blue1"
+            android:layout_gravity="right"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+    <!-- 📊 Stats Display Section -->
+    <ScrollView
+        android:id="@+id/statsScroll"
+        android:layout_below="@id/searchRow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="8dp"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/playerStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Player stats will appear here..."
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:lineSpacingExtra="6dp"
+            android:padding="8dp" />
+    </ScrollView>
+
+</RelativeLayout>

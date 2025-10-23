@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:fadingEdge="vertical"
+    android:background="@color/blue2">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="50dp">
+
+        <EditText
+            android:id="@+id/playerID"
+            android:hint="Player ID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:background="@drawable/blue_border"
+            android:layout_marginVertical="10dp"
+            android:padding="10dp"/>
+
+        <EditText
+            android:id="@+id/playerName"
+            android:hint="Player Name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:padding="10dp"/>
+
+        <EditText
+            android:id="@+id/playerteam"
+            android:hint="Player team"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:padding="10dp"
+            android:layout_marginVertical="10dp"/>
+
+        <EditText
+            android:id="@+id/playerRuns"
+            android:hint="Runs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:inputType="number"
+            android:padding="10dp"
+            android:layout_marginTop="30dp"/>
+
+        <EditText
+            android:id="@+id/playerBalls"
+            android:hint="Balls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:inputType="number"
+            android:padding="10dp"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/playerWicket"
+            android:hint="Wickets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:padding="10dp"
+            android:inputType="number"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/playerOvers"
+            android:hint="Overs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:padding="10dp"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/playergivenRuns"
+            android:hint="Given Runs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/blue_border"
+            android:padding="10dp"
+            android:inputType="number"
+            android:layout_marginTop="10dp"/>
+
+
+
+        <Button
+            android:id="@+id/saveplayerBtn"
+            android:text="Add Player"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue1"
+            android:textColor="@color/white"
+            android:layout_marginTop="20dp"
+            android:layout_marginVertical="50dp"/>
+
+    </LinearLayout>
+</ScrollView>
